@@ -8,6 +8,16 @@ A lightweight, zero-dependency server-only FXServer Lua resource for FiveM (and 
 
 Every integration is optional: leave `api_token` or `webhook_url` empty and that module skips cleanly.
 
+## Screenshots
+
+### Live FiveM Widgets, All 10 SVG Badge Styles & JSON API
+
+![Live NodeRings FiveM widgets, all 10 SVG badge styles, and JSON API response](docs/screenshots/status-widgets-badges.png)
+
+### FXServer Console Output & Discord Webhook Embed
+
+![FXServer console startup banner, commands, and live Discord webhook embed preview](docs/screenshots/console-and-discord.png)
+
 ---
 
 ## Installation
